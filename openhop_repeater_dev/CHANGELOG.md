@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.63
+
+- Track upstream `DEV` commit `646940d` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `f651db8`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/f651db813076d238df5f4496053ff9f6151a1d40...646940da53b4aedbc84c6092bd63d40bc6cdc2a8
+- Included upstream commits:
+  - `b38e66c` fix(sensors): read the VE.Direct port once even past its deadline
+  - `646940d` Merge pull request #555 from Treehouse-00/fix/vedirect-read-past-deadline
+
 ## 2.1.62
 
 - Track upstream `DEV` commit `f651db8` from `openhop/openhop-repeater:dev`
