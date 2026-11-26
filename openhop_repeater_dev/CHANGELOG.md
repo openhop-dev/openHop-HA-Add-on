@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.64
+
+- Track upstream `DEV` commit `88c6131` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `646940d`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/646940da53b4aedbc84c6092bd63d40bc6cdc2a8...88c61319890b8a9514f40f40051865c2a798ad0f
+- Included upstream commits:
+  - `aa3afae` fix(api): read the JSON body in db_purge again
+  - `88c6131` Merge pull request #591 from Treehouse-00/fix/db-purge-json-body
+
 ## 2.1.63
 
 - Track upstream `DEV` commit `646940d` from `openhop/openhop-repeater:dev`
