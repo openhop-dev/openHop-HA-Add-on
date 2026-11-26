@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.1.62
+
+- Track upstream `DEV` commit `f651db8` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `b6f789c`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/b6f789ce2cf66cf3bc751ad7c1e43a2a14571f0d...f651db813076d238df5f4496053ff9f6151a1d40
+- Included upstream commits:
+  - `5929b1e` Add BME680 sensor plug-in
+  - `f933a39` fix(rrdtool): keep the packet counters in the RRD handler
+  - `6dda3b7` Merge pull request #582 from Treehouse-00/perf/rrd-cumulative-counts
+  - `f651db8` Merge pull request #580 from SparkyJosh/add-bme680-sensor
+
 ## 2.1.61
 
 - Track upstream `DEV` commit `b6f789c` from `openhop/openhop-repeater:dev`
