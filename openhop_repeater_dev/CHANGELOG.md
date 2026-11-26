@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.1.60
+
+- Track upstream `DEV` commit `6dda3b7` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `9844406`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/98444069ee49d21aff1e2a4d67a53ae7c53fecaa...6dda3b79fb5bafffbb3f0117b9569f929d539f80
+- Included upstream commits:
+  - `f933a39` fix(rrdtool): keep the packet counters in the RRD handler
+  - `5159e9c` Fix json required in api
+  - `b6f789c` Merge pull request #590 from coliss86/fix/unsupported
+  - `6dda3b7` Merge pull request #582 from Treehouse-00/perf/rrd-cumulative-counts
+
 ## 2.1.59
 
 - Track upstream `DEV` commit `9844406` from `openhop/openhop-repeater:dev`
