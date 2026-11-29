@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.65
+
+- Track upstream `DEV` commit `c6b0fb6` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `88c6131`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/88c61319890b8a9514f40f40051865c2a798ad0f...c6b0fb66ea6f8b7cf789283733e476041e6dc362
+- Included upstream commits:
+  - `aca6a9c` fix(test): Fix OS-dependent collector tests in `test_default_route.py`
+  - `c6b0fb6` Merge pull request #595 from coliss86/fix/default_route
+
 ## 2.1.64
 
 - Track upstream `DEV` commit `88c6131` from `openhop/openhop-repeater:dev`
