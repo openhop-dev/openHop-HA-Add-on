@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.67
+
+- Track upstream `DEV` commit `521ff9c` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `5429321`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/5429321eeddfc1674a07a07833ceff7fbf269063...521ff9c279919e2918a3477084857147f7391191
+- Included upstream commits:
+  - `c29ac08` fix(test): Test suite silently exits at ~84% when run in a container
+  - `521ff9c` Merge pull request #593 from coliss86/fix/setup-wizard-test
+
 ## 2.1.66
 
 - Track upstream `DEV` commit `5429321` from `openhop/openhop-repeater:dev`
