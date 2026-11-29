@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.66
+
+- Track upstream `DEV` commit `5429321` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `c6b0fb6`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/c6b0fb66ea6f8b7cf789283733e476041e6dc362...5429321eeddfc1674a07a07833ceff7fbf269063
+- Included upstream commits:
+  - `6f12608` fix(config): preserve modem tokens for matching radios
+  - `5429321` Merge pull request #562 from agessaman/fix/radios-modem-token
+
 ## 2.1.65
 
 - Track upstream `DEV` commit `c6b0fb6` from `openhop/openhop-repeater:dev`
