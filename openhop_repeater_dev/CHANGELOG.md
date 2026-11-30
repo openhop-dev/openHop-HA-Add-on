@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.68
+
+- Track upstream `DEV` commit `371cafe` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `521ff9c`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/521ff9c279919e2918a3477084857147f7391191...371cafe3fc930b06fb2f0f0802c7ef7ba44344de
+- Included upstream commits:
+  - `340d92f` fix(sensors): make the I2C schema defaults load; UPS (E) current
+  - `371cafe` Merge pull request #529 from Treehouse-00/fix/sensor-i2c-address
+
 ## 2.1.67
 
 - Track upstream `DEV` commit `521ff9c` from `openhop/openhop-repeater:dev`
