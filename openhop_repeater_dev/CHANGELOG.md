@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.1.69
+
+- Track upstream `DEV` commit `687aa56` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `371cafe`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/371cafe3fc930b06fb2f0f0802c7ef7ba44344de...687aa56b201cc604c7a5c2af39a330d4b26b574b
+- Included upstream commits:
+  - `9914c33` Fix malformed policy conditions matching every packet
+  - `daff69a` Prevent duplicate companion delivery during SQLite writes
+  - `44b9736` Apply preamble updates and round radio frequency to whole hertz
+  - `8f664de` Preserve configured modem TX limits for companions
+  - `b570fa4` Expose modem-reported TX power in stats and companion settings
+  - `bf0ccc6` Bundle MQTT packet-exclusion persistence fix
+  - `10d7581` Bundle MQTT packet selectors and stable chunk imports
+  - `9882ff7` Fix offline radio preset parsing
+
 ## 2.1.68
 
 - Track upstream `DEV` commit `371cafe` from `openhop/openhop-repeater:dev`
