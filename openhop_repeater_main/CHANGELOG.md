@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.1.7
+
+- Track upstream `MAIN` commit `633bced` from `openhop/openhop-repeater:main`
+- Previous tracked commit: `13eb8b2`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/13eb8b2ea8b1cdb4a07ed6e282dc99e3aa8a5a8b...633bced4a9971b69a43ac5b9efe680b8426abf99
+- Included upstream commits:
+  - `4c2f511` feat(analytics): report every radio's noise floor in /stats
+  - `f56daf5` chore(web): rebuild bundled UI assets
+  - `1046952` feat(mqtt): attribute published packets to the radio that carried them
+  - `ce2e082` fix(mqtt): make the two publish filters actually filter
+  - `7becb4a` fix(mqtt): stop the invalid-packet filter from swallowing TRACE
+  - `043128e` feat(mqtt): report each radio's TX power in the status radio map
+  - `8f16a2c` fix(fabric): validate fan-out where a caller can still act on it
+  - `5347b23` fix(mqtt): a filtered broker is not an absent one
+
 ## 2.1.6
 
 - Fix Main add-on startup for multi-radio configurations that have no legacy top-level `radio_type`; preserve their radio list, fabric settings, and credentials.
