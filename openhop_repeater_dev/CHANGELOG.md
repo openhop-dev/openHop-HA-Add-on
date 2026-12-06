@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.72
+
+- Track upstream `DEV` commit `e13ba61` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `37e4f2f`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/37e4f2f0cff6229773dc49f24829eef17268f8d1...e13ba6178345f2169af74538bcc04c76e3ae36c2
+- Included upstream commits:
+  - `092aa38` fix(router): say when no_tx mode is what blocked an injected TX
+  - `e13ba61` Merge pull request #584 from rmurray484/fix/explain-no-tx-inject-failure
+
 ## 2.1.71
 
 - Track upstream `DEV` commit `37e4f2f` from `openhop/openhop-repeater:dev`
