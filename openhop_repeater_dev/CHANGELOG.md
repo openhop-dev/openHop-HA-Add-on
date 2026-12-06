@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.76
+
+- Track upstream `DEV` commit `12e3569` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `7763012`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/77630120c1d5e059cc5526c997d1e5e24c8a886d...12e3569b8e0a8c7ba93cb290feabbe9f2aa40038
+- Included upstream commits:
+  - `633bced` Merge pull request #605 from openhop-dev/dev
+  - `12e3569` Merge 1.1.5 release history back into dev
+
 ## 2.1.75
 
 - Track upstream `DEV` commit `7763012` from `openhop/openhop-repeater:dev`
