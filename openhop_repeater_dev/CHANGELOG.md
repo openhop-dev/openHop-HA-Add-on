@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.75
+
+- Track upstream `DEV` commit `7763012` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `b544ddd`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/b544ddd590a73dc07fda2e2684f7af7d68601acf...77630120c1d5e059cc5526c997d1e5e24c8a886d
+- Included upstream commits:
+  - `7763012` Restore Core Git dependency for development builds
+
 ## 2.1.74
 
 - Track upstream `DEV` commit `b544ddd` from `openhop/openhop-repeater:dev`
