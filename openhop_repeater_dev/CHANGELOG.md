@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.71
+
+- Track upstream `DEV` commit `37e4f2f` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `d26a884`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/d26a884632af054f1d4a6a2919250e39ccaa94ac...37e4f2f0cff6229773dc49f24829eef17268f8d1
+- Included upstream commits:
+  - `c54bc5f` perf(router): wait on the queue instead of polling it every 100 ms
+  - `37e4f2f` Merge pull request #571 from Treehouse-00/perf/idle-wakeups
+
 ## 2.1.70
 
 - Track upstream `DEV` commit `d26a884` from `openhop/openhop-repeater:dev`
