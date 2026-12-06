@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.70
+
+- Track upstream `DEV` commit `d26a884` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `687aa56`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/687aa56b201cc604c7a5c2af39a330d4b26b574b...d26a884632af054f1d4a6a2919250e39ccaa94ac
+- Included upstream commits:
+  - `0bbe9f2` fix(airtime): record a packet's length on air, not its payload's
+  - `d26a884` Merge pull request #577 from Treehouse-00/fix/airtime-chart-raw-length
+
 ## 2.1.69
 
 - Track upstream `DEV` commit `687aa56` from `openhop/openhop-repeater:dev`
