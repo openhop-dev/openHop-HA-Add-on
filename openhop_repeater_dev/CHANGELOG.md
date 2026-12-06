@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.1.74
+
+- Track upstream `DEV` commit `b544ddd` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `a82d269`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/a82d2697f48bf0aebfff6ac523ff840a6013811b...b544ddd590a73dc07fda2e2684f7af7d68601acf
+- Included upstream commits:
+  - `8499c54` Refresh Repeater README and documentation navigation
+  - `77aedcf` Bundle translated mobile UI for Repeater release
+  - `a872d80` Pin Repeater to published Core 1.1.4
+  - `77cb4a5` Bundle offline release notes and branded upgrade dialog
+  - `6b0f86f` Remove internal planning documents
+  - `b544ddd` Merge pull request #604 from openhop-dev/chore/repeater-release-prep
+
 ## 2.1.73
 
 - Track upstream `DEV` commit `a82d269` from `openhop/openhop-repeater:dev`
