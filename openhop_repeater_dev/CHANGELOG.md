@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.73
+
+- Track upstream `DEV` commit `a82d269` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `e13ba61`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/e13ba6178345f2169af74538bcc04c76e3ae36c2...a82d2697f48bf0aebfff6ac523ff840a6013811b
+- Included upstream commits:
+  - `206ca3f` Return the full CRC history window by default
+  - `a82d269` Merge pull request #603 from openhop-dev/fix-v-dec5
+
 ## 2.1.72
 
 - Track upstream `DEV` commit `e13ba61` from `openhop/openhop-repeater:dev`
