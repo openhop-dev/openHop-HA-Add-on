@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.1.77
+
+- Track upstream `DEV` commit `1af37d5` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `12e3569`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/12e3569b8e0a8c7ba93cb290feabbe9f2aa40038...1af37d5e1713eb1747bb49101618f8cce9653997
+- Included upstream commits:
+  - `c477bce` feat: add native read-only MCP with LAN tokens and optional OAuth
+  - `828261e` docs: record MCP rebase verification and candidate provenance
+  - `fbee92f` fix: gate MCP visibility on explicit YAML opt-in
+  - `53512eb` feat: add explicit read-write MCP tokens and scoped controls
+  - `b78b51b` refactor: simplify native MCP to scoped agent tokens
+  - `0ccf38f` feat: support normal MCP upgrades and automatic LAN setup
+  - `6d730a7` build: bundle universal MCP client setup prompt
+  - `5e2b401` ci: remove personal fork routing from upstream publishing
+
 ## 2.1.76
 
 - Track upstream `DEV` commit `12e3569` from `openhop/openhop-repeater:dev`
