@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.1.79
+
+- Track upstream `DEV` commit `1611ee3` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `a6b063a`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/a6b063a64045d990b961331fbacbff0ac6370f3d...1611ee3f95f24ae16d5f49ae039f3fb51597b262
+- Included upstream commits:
+  - `bdbc422` fix(mqtt): merge a preset override's tls settings key by key
+  - `5330ec6` fix(rooms): keep room passwords on the room and room sync I/O off the loop
+  - `724c9c2` Merge feat/meshcore-1.19-parity into fix/room-cli-credentials-and-sync-io
+  - `e21e5f2` Merge remote-tracking branch 'origin/feat/meshcore-1.19-parity' into fix/room-cli-credentials-and-sync-io
+  - `0fb5dd6` fix(gps): keep every satellite system listed and drop credentials from /api/gps
+  - `b782eab` Merge GPS parsing and credential fixes (PR #628)
+  - `38a302b` Merge MQTT TLS preset override fix (PR #508)
+  - `042748c` Require a returned trace for neighbor ping success
+
 ## 2.1.78
 
 - Track upstream `DEV` commit `a6b063a` from `openhop/openhop-repeater:dev`
