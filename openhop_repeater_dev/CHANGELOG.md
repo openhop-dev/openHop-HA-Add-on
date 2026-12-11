@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.1.78
+
+- Track upstream `DEV` commit `a6b063a` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `1af37d5`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/1af37d5e1713eb1747bb49101618f8cce9653997...a6b063a64045d990b961331fbacbff0ac6370f3d
+- Included upstream commits:
+  - `ca45773` fix(status): fit RepeaterStats fields to their wire types
+  - `4a2177c` feat(status): answer MeshCore 1.19 status for repeaters and rooms
+  - `0b0e98a` feat(text): check server text as MeshCore 1.19 does
+  - `37404d0` feat(flood): forward scope-0 transport floods as unscoped
+  - `181bc01` feat(acl): read-only password and shared logins as MeshCore 1.19 does
+  - `db93335` feat(telemetry): answer MeshCore 1.19 telemetry subscriptions
+  - `0687aea` feat(cli): add MeshCore 1.19 advert.loc, ro.password and dutycycle
+  - `dff3e77` fix(review): skip removed subscribers and keep passwords out of CLI logs
+
 ## 2.1.77
 
 - Track upstream `DEV` commit `1af37d5` from `openhop/openhop-repeater:dev`
