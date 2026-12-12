@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.1.83
+
+- Track upstream `DEV` commit `c051bcd` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `f9a30f2`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/f9a30f21501ea001121d83b0c0cb19f7930eb8e3...c051bcdfa00e6994719bfc0085ca55c81bfc53af
+- Included upstream commits:
+  - `46c71e8` fix(router): offer only the first copy of a packet to local handlers
+  - `67c08e9` Merge remote-tracking branch 'upstream/dev' into fix/first-copy-forwarding
+  - `1eca9d4` fix(router): keep pending duplicates out of RF forwarding
+  - `6942151` refactor(router): let the engine track first copies and bound duplicate history
+  - `e415b8f` fix(router): retry eligible paths and preserve originals after failed forwarding
+  - `490c776` fix(companion): report radio errors in the legacy packet stats fallback
+  - `f85daa5` fix(repeater): account for actual dispatcher drops and preserve eligible paths
+  - `e186b2a` fix(router): share slots across copies and commit authenticated delivery immediately
+
 ## 2.1.82
 
 - Track upstream `DEV` commit `f9a30f2` from `openhop/openhop-repeater:dev`
