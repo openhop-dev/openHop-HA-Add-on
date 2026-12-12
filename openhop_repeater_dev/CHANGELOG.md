@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.80
+
+- Track upstream `DEV` commit `ecf24ab` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `1611ee3`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/1611ee3f95f24ae16d5f49ae039f3fb51597b262...ecf24ab1a04de699bb63441cd4cceeb0ba347573
+- Included upstream commits:
+  - `74562bc` Report shared dispatcher packet counters to hosted companions
+  - `ecf24ab` Merge pull request #630 from agessaman/fix/companion-radio-stats
+
 ## 2.1.79
 
 - Track upstream `DEV` commit `1611ee3` from `openhop/openhop-repeater:dev`
