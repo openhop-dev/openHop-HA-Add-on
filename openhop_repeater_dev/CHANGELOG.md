@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.1.81
+
+- Track upstream `DEV` commit `55e03e5` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `ecf24ab`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/ecf24ab1a04de699bb63441cd4cceeb0ba347573...55e03e5f767e951026ea5ad79413a02e849e3be7
+- Included upstream commits:
+  - `9c8fc06` feat(sensors): read per-radio modem diagnostics and active TCP ports
+  - `c7e0389` test(sensors): check modem authorization on the original request only
+  - `45d82d6` fix(sensors): show every reported radio regardless of controller or readiness
+  - `90904ec` Merge upstream dev into the multi-radio modem sensor branch
+  - `55e03e5` Merge pull request #631 from yellowcooln/feat/modem-sensor-multi-radio
+
 ## 2.1.80
 
 - Track upstream `DEV` commit `ecf24ab` from `openhop/openhop-repeater:dev`
