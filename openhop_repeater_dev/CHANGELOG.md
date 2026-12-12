@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.1.82
+
+- Track upstream `DEV` commit `f9a30f2` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `55e03e5`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/55e03e5f767e951026ea5ad79413a02e849e3be7...f9a30f21501ea001121d83b0c0cb19f7930eb8e3
+- Included upstream commits:
+  - `a33cd86` fix(mqtt): retry a broker connect that fails before the handshake
+  - `cc3e277` fix(airtime): chart a relayed packet's reception on a single radio
+  - `bcc49ab` Merge single-radio RX airtime accounting fix (PR #578)
+  - `4d6b73f` Merge MQTT initial connection retry fix (PR #506)
+  - `cfb9797` Merge upstream dev while retaining local bug fixes
+  - `f9a30f2` fix: Ui timezones
+
 ## 2.1.81
 
 - Track upstream `DEV` commit `55e03e5` from `openhop/openhop-repeater:dev`
