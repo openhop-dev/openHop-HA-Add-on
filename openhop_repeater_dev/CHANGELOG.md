@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.1.91
+
+- Track upstream `DEV` commit `7e6e771` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `fc3387e`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/fc3387e90d4c829c15f40c6045168a6bcc4cd902...7e6e7712c14a5417a873f9dcffb70eda13d33d0a
+- Included upstream commits:
+  - `3361c32` fix(discovery): stay silent to discovery requests when repeat is off
+  - `9aff598` fix(room_server): grant read-write to a blank login on an open room
+  - `2842e1a` feat(mqtt): report battery_mv in status stats
+  - `7ad52b9` fix(mqtt): tolerate a collector built without a battery getter
+  - `14f9970` Merge pull request #642 from agessaman/fix/issue-347
+  - `eb5ec77` Merge pull request #644 from agessaman/fix/issue-564
+  - `8fbd584` fix(room_server): warn when a room is open to anonymous posting
+  - `7e6e771` Merge pull request #639 from agessaman/fix/issue-560
+
 ## 2.1.90
 
 - Track upstream `DEV` commit `fc3387e` from `openhop/openhop-repeater:dev`
