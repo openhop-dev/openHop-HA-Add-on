@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.1.92
+
+- Track upstream `DEV` commit `6cf6a9a` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `7e6e771`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/7e6e7712c14a5417a873f9dcffb70eda13d33d0a...6cf6a9a79edfbf78ac8ffc989b05a759e574c0e6
+- Included upstream commits:
+  - `36f396d` fix(setup): write the preset's enable pin to the radio config
+  - `05ada82` fix(config): keep en_pin and en_pins from contradicting each other
+  - `da48288` fix(config): keep en_pin when en_pins is an empty list
+  - `6cf6a9a` Merge pull request #643 from agessaman/fix/issue-467
+
 ## 2.1.91
 
 - Track upstream `DEV` commit `7e6e771` from `openhop/openhop-repeater:dev`

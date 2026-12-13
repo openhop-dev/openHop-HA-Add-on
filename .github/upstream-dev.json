@@ -2,5 +2,5 @@
   "addon_dir": "openhop_repeater_dev",
   "channel": "dev",
   "image": "openhop/openhop-repeater:dev",
-  "revision": "7e6e7712c14a5417a873f9dcffb70eda13d33d0a"
+  "revision": "6cf6a9a79edfbf78ac8ffc989b05a759e574c0e6"
 }
