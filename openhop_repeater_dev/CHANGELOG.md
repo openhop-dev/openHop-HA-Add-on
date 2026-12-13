@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.1.93
+
+- Track upstream `DEV` commit `457c11a` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `6cf6a9a`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/6cf6a9a79edfbf78ac8ffc989b05a759e574c0e6...457c11afb05b8fc0a42ccb258d8332aade9a605e
+- Included upstream commits:
+  - `32fe8e1` fix(regions): repair legacy transport keys and validate region names
+  - `882150e` fix(regions): keep region sync and edits working with legacy names
+  - `457c11a` Merge pull request #648 from agessaman/fix/core-62-transport-keys
+
 ## 2.1.92
 
 - Track upstream `DEV` commit `6cf6a9a` from `openhop/openhop-repeater:dev`
