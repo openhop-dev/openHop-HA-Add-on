@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.1.94
+
+- Track upstream `DEV` commit `84d92de` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `457c11a`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/457c11afb05b8fc0a42ccb258d8332aade9a605e...84d92dee70565a5990bfdfccf70dd974f123c5c6
+- Included upstream commits:
+  - `2ed1243` fix(config): only drop identity_key when the identity file holds it
+  - `2eaf37c` Merge dev into fix/identity-file-strip
+  - `8cc8a1c` fix(config): read the identity file the same way the loader does
+  - `84d92de` Merge pull request #649 from agessaman/fix/identity-file-strip
+
 ## 2.1.93
 
 - Track upstream `DEV` commit `457c11a` from `openhop/openhop-repeater:dev`
