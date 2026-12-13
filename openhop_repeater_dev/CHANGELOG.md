@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.86
+
+- Track upstream `DEV` commit `629bad7` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `e693d68`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/e693d68ef876617270aa1889dae09adaa184361e...629bad7b7b0a588891069f1e79582c443ec909c9
+- Included upstream commits:
+  - `977f7e3` fix(engine): attribute single-radio transmits to the only radio
+  - `629bad7` Merge pull request #637 from agessaman/fix/single-radio-tx-id
+
 ## 2.1.85
 
 - Track upstream `DEV` commit `e693d68` from `openhop/openhop-repeater:dev`
