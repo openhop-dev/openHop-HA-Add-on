@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.1.84
+
+- Track upstream `DEV` commit `1186e7e` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `c051bcd`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/c051bcdfa00e6994719bfc0085ca55c81bfc53af...1186e7ec523723f89ccd38b7c23d694715c2fbee
+- Included upstream commits:
+  - `cf53192` fix(engine): treat a 0 dBm noise floor reading as no reading
+  - `9e636d6` merge: integrate upstream dev into zero noise floor fix
+  - `69fd700` fix(engine): scope zero noise floor warnings to each radio
+  - `7dba371` fix(engine): reset the zero noise floor count after a good reading
+  - `1186e7e` Merge pull request #636 from agessaman/fix/ignore-zero-noise-floor-stack
+
 ## 2.1.83
 
 - Track upstream `DEV` commit `c051bcd` from `openhop/openhop-repeater:dev`
