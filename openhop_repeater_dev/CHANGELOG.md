@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.1.87
+
+- Track upstream `DEV` commit `14f9970` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `629bad7`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/629bad7b7b0a588891069f1e79582c443ec909c9...14f99708ac9b8c947b774874f6f5dc047bee0a1b
+- Included upstream commits:
+  - `3361c32` fix(discovery): stay silent to discovery requests when repeat is off
+  - `5aac102` fix(mqtt): stop defaulting the observer IATA to the test region
+  - `c8fb5f9` fix(config): keep a file-backed identity key out of config.yaml
+  - `b55fdc1` Merge pull request #640 from agessaman/fix/issue-586
+  - `fc3387e` Merge pull request #641 from agessaman/fix/issue-476
+  - `14f9970` Merge pull request #642 from agessaman/fix/issue-347
+
 ## 2.1.86
 
 - Track upstream `DEV` commit `629bad7` from `openhop/openhop-repeater:dev`
