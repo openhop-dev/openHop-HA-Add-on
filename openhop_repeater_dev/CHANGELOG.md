@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.1.96
+
+- Track upstream `DEV` commit `f8d320d` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `4540770`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/45407704563d1a0b253d8d239d6dac046135ec0d...f8d320d52b3da29f196e07a8c0520e9d9f321262
+- Included upstream commits:
+  - `21ac444` fix(mqtt): treat a blank IATA as XXX and warn on the old test default
+  - `4aab9b9` fix(mqtt): trim spaces around the IATA code
+  - `f8d320d` Merge pull request #650 from agessaman/fix/iata-blank-and-test
+
 ## 2.1.95
 
 - Track upstream `DEV` commit `4540770` from `openhop/openhop-repeater:dev`
