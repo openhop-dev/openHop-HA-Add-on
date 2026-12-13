@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.1.95
+
+- Track upstream `DEV` commit `4540770` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `84d92de`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/84d92dee70565a5990bfdfccf70dd974f123c5c6...45407704563d1a0b253d8d239d6dac046135ec0d
+- Included upstream commits:
+  - `5b9b396` fix(engine): send locally originated packets without the relay delay
+  - `0279cd1` fix(engine): keep the relay delay for relayed traces
+  - `690685b` test(engine): release storage after the trace relay delay test
+  - `d908960` Merge dev into fix/issue-533
+  - `4540770` Merge pull request #647 from agessaman/fix/issue-533
+
 ## 2.1.94
 
 - Track upstream `DEV` commit `84d92de` from `openhop/openhop-repeater:dev`
