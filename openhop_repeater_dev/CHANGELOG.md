@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.90
+
+- Track upstream `DEV` commit `fc3387e` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `eb5ec77`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/eb5ec77bb6cc5312d12025c879f6e3620ab6b43b...fc3387e90d4c829c15f40c6045168a6bcc4cd902
+
 ## 2.1.89
 
 - Track upstream `DEV` commit `eb5ec77` from `openhop/openhop-repeater:dev`
