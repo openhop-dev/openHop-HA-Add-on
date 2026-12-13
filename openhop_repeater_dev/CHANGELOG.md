@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.1.85
+
+- Track upstream `DEV` commit `e693d68` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `1186e7e`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/1186e7ec523723f89ccd38b7c23d694715c2fbee...e693d68ef876617270aa1889dae09adaa184361e
+- Included upstream commits:
+  - `7591be0` fix(room_server): stop evicting idle and unreachable room members
+  - `e1af758` fix(room_server): stop re-pushing a client's newest post after login
+  - `c4cb139` Merge remote-tracking branch 'upstream/dev' into fix/room-member-eviction
+  - `41a1d50` merge: integrate upstream dev into room member eviction fix
+  - `b72c165` fix(room_server): match firmware member and push pause behaviour
+  - `92e944c` fix(room_server): defer pushes after successful login
+  - `4b922fd` fix(room_server): clear stale push state once per process
+  - `e693d68` Merge pull request #635 from agessaman/fix/room-member-eviction
+
 ## 2.1.84
 
 - Track upstream `DEV` commit `1186e7e` from `openhop/openhop-repeater:dev`
