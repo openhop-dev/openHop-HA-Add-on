@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.1.89
+
+- Track upstream `DEV` commit `eb5ec77` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `b55fdc1`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/b55fdc11ef7a5c53c03a02d6e4f3dde0755468a1...eb5ec77bb6cc5312d12025c879f6e3620ab6b43b
+- Included upstream commits:
+  - `3361c32` fix(discovery): stay silent to discovery requests when repeat is off
+  - `5aac102` fix(mqtt): stop defaulting the observer IATA to the test region
+  - `2842e1a` feat(mqtt): report battery_mv in status stats
+  - `7ad52b9` fix(mqtt): tolerate a collector built without a battery getter
+  - `fc3387e` Merge pull request #641 from agessaman/fix/issue-476
+  - `14f9970` Merge pull request #642 from agessaman/fix/issue-347
+  - `eb5ec77` Merge pull request #644 from agessaman/fix/issue-564
+
 ## 2.1.88
 
 - Track upstream `DEV` commit `b55fdc1` from `openhop/openhop-repeater:dev`
