@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.1.99
+
+- Track upstream `DEV` commit `f111eae` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `b504a5b`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/b504a5bfe3022345f8e570f754bc7432ddeaeb0d...f111eae96828f4b945adb4d63d31c02f1dfd590d
+- Included upstream commits:
+  - `d3c450d` feat(radio): radio lease so a plugin can borrow the LoRa chip without restarts
+  - `8603823` fix(radio): mount radio lease as a nested endpoint so the OpenAPI contract check sees it
+  - `70ba703` Merge radio lease API with safe handover and recovery
+  - `cdde95d` Wait for native GPIO workers before radio handover
+  - `0ef7a75` Keep CAD ownership across web server restarts
+  - `dfee385` Consolidate radio lease checkpoint code and tests
+  - `f111eae` Merge pull request #660 from openhop-dev/fix/radio-lease-lifecycle
+
 ## 2.1.98
 
 - Track upstream `DEV` commit `b504a5b` from `openhop/openhop-repeater:dev`
