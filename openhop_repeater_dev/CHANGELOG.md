@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.1.98
+
+- Track upstream `DEV` commit `b504a5b` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `842d2c6`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/842d2c60f07c5584ec97a22ed363b962560578f0...b504a5bfe3022345f8e570f754bc7432ddeaeb0d
+- Included upstream commits:
+  - `04fc384` Gate dashboard password hashing behind authoritative preflight
+  - `5417dd5` Bundle password hashing dialog URL fix
+  - `8502257` Reject malformed Argon2id salt and checksum encodings
+  - `fd11ca0` Revalidate queued CLI password changes under the config write lock
+  - `98d31ed` Revalidate credentials throughout WebSocket and SSE connections
+  - `60a89c7` Require the patched PyJWT 2.x security baseline
+  - `6306d3b` Upgrade Bandit and fail the security gate on scan errors
+  - `f46ce4b` Annotate confirmed Bandit hardcoded-password false positives
+
 ## 2.1.97
 
 - Track upstream `DEV` commit `842d2c6` from `openhop/openhop-repeater:dev`
