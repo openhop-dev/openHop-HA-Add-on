@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.97
+
+- Track upstream `DEV` commit `842d2c6` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `f8d320d`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/f8d320d52b3da29f196e07a8c0520e9d9f321262...842d2c60f07c5584ec97a22ed363b962560578f0
+- Included upstream commits:
+  - `842d2c6` Add opt-in Argon2id password storage and restricted recovery
+
 ## 2.1.96
 
 - Track upstream `DEV` commit `f8d320d` from `openhop/openhop-repeater:dev`
