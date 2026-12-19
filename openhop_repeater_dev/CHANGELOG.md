@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.1.101
+
+- Track upstream `DEV` commit `8f99be8` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `539d6c8`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/539d6c8b6722fca37c86bfcbedd9034c1d43f412...8f99be8f68399628d3e855ab0222fd943f501042
+- Included upstream commits:
+  - `b3fddb0` fix(api): report effective TCP modem token presence per radio
+  - `43ba60d` build(web): bundle RepeaterUI 89b6d70999 for TCP token status
+  - `1982ec8` build(web): ship RepeaterUI a0b405e292 to preserve inherited radio types
+  - `8f99be8` Merge pull request #661 from yellowcooln/fix/modem-tcp-token-status
+
 ## 2.1.100
 
 - Track upstream `DEV` commit `539d6c8` from `openhop/openhop-repeater:dev`
