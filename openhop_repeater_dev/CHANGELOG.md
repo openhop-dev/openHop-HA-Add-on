@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.100
+
+- Track upstream `DEV` commit `539d6c8` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `f111eae`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/f111eae96828f4b945adb4d63d31c02f1dfd590d...539d6c8b6722fca37c86bfcbedd9034c1d43f412
+- Included upstream commits:
+  - `d10586d` fix(config): keep a radio's modem token when it inherits radio_type
+  - `539d6c8` Merge pull request #653 from Treehouse-00/fix/radios-inherited-type-token
+
 ## 2.1.99
 
 - Track upstream `DEV` commit `f111eae` from `openhop/openhop-repeater:dev`
