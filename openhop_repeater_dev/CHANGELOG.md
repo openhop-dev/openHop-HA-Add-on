@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.1.105
+
+- Track upstream `DEV` commit `2471b0a` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `f1a7569`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/f1a7569d06f07cc48787d507149269ff99e1068e...2471b0a3e6caa52ea4cd22ed573d7694177cd61d
+- Included upstream commits:
+  - `e2f197a` feat(policy): add regex operators to policy conditions
+  - `ece6706` build(web): bundle RepeaterUI af12190608 for policy regex operators
+  - `ccbb8b9` test(mcp): give the late initializer test a longer deadline
+  - `dc09566` fix(policy): bound regex matching and isolate cache keys
+  - `75091de` Merge PR #687: allow late MCP initializer cleanup on slow runners
+  - `d5b42e9` build: require the tested regex baseline
+  - `ff6d83f` build(web): bundle mobile policy condition editor
+  - `f679bb6` feat(policy): preview draft rules against stored packets
+
 ## 2.1.104
 
 - Track upstream `DEV` commit `f1a7569` from `openhop/openhop-repeater:dev`
