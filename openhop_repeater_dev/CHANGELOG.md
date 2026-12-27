@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.1.106
+
+- Track upstream `DEV` commit `d019d89` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `2471b0a`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/2471b0a3e6caa52ea4cd22ed573d7694177cd61d...d019d8950c1ab558e0f2b019b7d656f22d423c38
+- Included upstream commits:
+  - `e633f6d` fix(plugins): keep only the current and previous release after an update
+  - `3309303` fix(mqtt): refuse a broker transport the publisher cannot start with
+  - `7b9b1bc` build: declare the MIT license as an SPDX expression
+  - `0b19a7e` docs(config): explain identity_file saves and en_pin vs en_pins
+  - `4bd18be` fix(status): match firmware RSSI fill-in and reply delay
+  - `505c8c6` fix(plugins): a plugin that exits with the service is not a crash
+  - `7ed79b9` fix(web): end event streams before joining HTTP workers
+  - `33380f9` fix(advert): read the tier thresholds the API and config file write
+
 ## 2.1.105
 
 - Track upstream `DEV` commit `2471b0a` from `openhop/openhop-repeater:dev`
