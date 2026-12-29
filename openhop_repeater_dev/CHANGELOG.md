@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.107
+
+- Track upstream `DEV` commit `56b130a` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `d019d89`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/d019d8950c1ab558e0f2b019b7d656f22d423c38...56b130af40bb83f12f29c69c9a613e2522e68301
+- Included upstream commits:
+  - `548775d` feat(radio): expose GDFU preset selection through modem leases
+  - `56b130a` Merge pull request #691 from yellowcooln/feat/gdfu-presets
+
 ## 2.1.106
 
 - Track upstream `DEV` commit `d019d89` from `openhop/openhop-repeater:dev`
