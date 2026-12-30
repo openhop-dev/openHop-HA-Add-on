@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.108
+
+- Track upstream `DEV` commit `c7bc48c` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `56b130a`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/56b130af40bb83f12f29c69c9a613e2522e68301...c7bc48c865978557b261c1848181a5d9b81aa0e8
+- Included upstream commits:
+  - `13acfdb` Bundle RepeaterUI 0c71c1c for installed plugin updates
+  - `c7bc48c` Merge pull request #693 from yellowcooln/fix/installed-plugin-update
+
 ## 2.1.107
 
 - Track upstream `DEV` commit `56b130a` from `openhop/openhop-repeater:dev`
