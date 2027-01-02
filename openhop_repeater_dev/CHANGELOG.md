@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.1.109
+
+- Track upstream `DEV` commit `9bc0b3a` from `openhop/openhop-repeater:dev`
+- Previous tracked commit: `c7bc48c`
+- Upstream diff: https://github.com/openhop-dev/openhop_repeater/compare/c7bc48c865978557b261c1848181a5d9b81aa0e8...9bc0b3aac0a71adea535e393b702c54946fb1ec8
+- Included upstream commits:
+  - `0721cf6` feat: add bounded read-only Path Explorer with bundled UI
+  - `b3511d1` Merge upstream dev and rebuild UI with local Path Explorer
+  - `7e7b0e7` build(ui): bundle persistent distance unit preference
+  - `a8834a8` build(ui): hide distances for unset neighbour locations
+  - `9bc0b3a` refactor: centralize Path Explorer SQLite reads
+
 ## 2.1.108
 
 - Track upstream `DEV` commit `c7bc48c` from `openhop/openhop-repeater:dev`
